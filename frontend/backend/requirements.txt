@@ -1,0 +1,5 @@
+# Backend requirements
+fastapi
+uvicorn
+pydantic
+python-dotenv

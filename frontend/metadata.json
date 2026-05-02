@@ -1,0 +1,8 @@
+{
+  "name": "WANDR | Smart AI Travel Assistant",
+  "description": "Next-generation travel planning with real-time AI itineraries, tactical mapping, and adaptive travel intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
